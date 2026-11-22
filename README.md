@@ -49,7 +49,7 @@ Every project here ships with a deterministic headless regression suite, publish
 | DEF Controller Auto (`CTRL_DEF`) | v0.5.2 | [Live listing](https://extensions.blender.org/add-ons/ctrl-def/) | [PieroFra/def-controller-auto](https://github.com/PieroFra/def-controller-auto) | [Issues](https://github.com/PieroFra/def-controller-auto/issues) |
 | Auto Copy Transforms DEF (`A.C.T.D.`) | v1.3.2 | [Live listing](https://extensions.blender.org/add-ons/auto-copy-transforms-def/) | [PieroFra/auto-copy-transforms-def](https://github.com/PieroFra/auto-copy-transforms-def) | [Issues](https://github.com/PieroFra/auto-copy-transforms-def/issues) |
 | Intelligent UV Mapping | v0.36.3 | *GitHub Release* ([v0.36.3](https://github.com/PieroFra/intelligent_uv/releases/tag/v0.36.3), optional RizomUV bridge) | [PieroFra/intelligent_uv](https://github.com/PieroFra/intelligent_uv) | [Issues](https://github.com/PieroFra/intelligent_uv/issues) |
-| FlexForge | v1.0.1 | - | [PieroFra/FlexForge](https://github.com/PieroFra/FlexForge) | [Issues](https://github.com/PieroFra/FlexForge/issues) |<!-- AUTO-VERSIONS:END -->
+| FlexForge | v1.0.2 | - | [PieroFra/FlexForge](https://github.com/PieroFra/FlexForge) | [Issues](https://github.com/PieroFra/FlexForge/issues) |<!-- AUTO-VERSIONS:END -->
 
 ### BBone to Bones (v0.2.1)
 
@@ -69,7 +69,7 @@ Automated UV unwrapping driven by curvature (VSA shape clustering), seam pinning
 
 [GitHub Release v0.36.3](https://github.com/PieroFra/intelligent_uv/releases/tag/v0.36.3) | [Direct ZIP Download](https://github.com/PieroFra/intelligent_uv/releases/download/v0.36.3/intelligent_uv-0.36.3.zip) | [Documentation](https://github.com/PieroFra/intelligent_uv#readme)
 
-### FlexForge (v1.0.1)
+### FlexForge (v1.0.2)
 
 Pose-driven muscle deformation for game-ready rigs: muscle capsules with anatomical taper and directional bias, weight transfer and mirror with L/R mapping, influence cap (4 weights max), shape key and bounce baking, and a glTF export with engine round-trip checks on Godot and Unity. Verified by a 17-suite headless regression suite (189 checks) on Blender 4.2 LTS through 5.2.
 

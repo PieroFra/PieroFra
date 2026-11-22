@@ -134,6 +134,8 @@ def main() -> int:
             new = versions["A.C.T.D."]
         elif "Intelligent UV Mapping" in line:
             new = versions["intelligent_uv"]
+        elif "FlexForge" in line:
+            new = versions["FlexForge"]
         else:
             return line
         return re.sub(r"\| v[0-9][0-9A-Za-z.]* \|", "| v%s |" % new, line, count=1)
@@ -167,6 +169,12 @@ def main() -> int:
     text = re.sub(
         r"(`A\.C\.T\.D\.` v)[0-9][0-9A-Za-z.]*\)",
         r"\g<1>%s)" % versions["A.C.T.D."],
+        text,
+    )
+
+    text = re.sub(
+        r"(### FlexForge \(v)[0-9][0-9A-Za-z.]*\)",
+        r"\g<1>%s)" % versions["FlexForge"],
         text,
     )
 
