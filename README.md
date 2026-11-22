@@ -28,6 +28,7 @@ The **Rigging Suite** consists of **3 independent rigging add-ons** (zero depend
 2. **Generating FK controllers from an existing `DEF_` skeleton?** -> **[DEF Controller Auto (`CTRL_DEF`)](https://extensions.blender.org/add-ons/ctrl-def/)** (`v0.3.3`)
 3. **Wiring `MCH_` / `ORG_` / `DEF_` constraints across one or two armatures?** -> **[Auto Copy Transforms DEF (`A.C.T.D.`)](https://extensions.blender.org/add-ons/auto-copy-transforms-def/)** (`v1.3.1`)
 4. **Preparing meshes for baking or game engines?** -> **[Intelligent UV Mapping](https://github.com/PieroFra/intelligent_uv)** (`v0.36.3`)
+5. **Adding pose-driven muscles with capped weights to a game rig?** -> **[FlexForge](https://github.com/PieroFra/FlexForge)** (`v1.0.1`)
 
 ## By the Numbers
 
@@ -45,19 +46,20 @@ Every project here ships with a deterministic headless regression suite, publish
 | Add-on | Version | Extensions | Repo | Tracker |
 |---|---|---|---|---|
 | BBone to Bones | v0.2.1 | [Live listing](https://extensions.blender.org/add-ons/bbone-to-bones/) | [PieroFra/bbone-to-bones](https://github.com/PieroFra/bbone-to-bones) | [Issues](https://github.com/PieroFra/bbone-to-bones/issues) |
-| DEF Controller Auto (`CTRL_DEF`) | v0.3.3 | [Live listing](https://extensions.blender.org/add-ons/ctrl-def/) | [PieroFra/def-controller-auto](https://github.com/PieroFra/def-controller-auto) | [Issues](https://github.com/PieroFra/def-controller-auto/issues) |
-| Auto Copy Transforms DEF (`A.C.T.D.`) | v1.3.1 | [Live listing](https://extensions.blender.org/add-ons/auto-copy-transforms-def/) | [PieroFra/auto-copy-transforms-def](https://github.com/PieroFra/auto-copy-transforms-def) | [Issues](https://github.com/PieroFra/auto-copy-transforms-def/issues) |
-| Intelligent UV Mapping | v0.36.3 | *GitHub Release* ([v0.36.3](https://github.com/PieroFra/intelligent_uv/releases/tag/v0.36.3), optional RizomUV bridge) | [PieroFra/intelligent_uv](https://github.com/PieroFra/intelligent_uv) | [Issues](https://github.com/PieroFra/intelligent_uv/issues) |<!-- AUTO-VERSIONS:END -->
+| DEF Controller Auto (`CTRL_DEF`) | v0.5.2 | [Live listing](https://extensions.blender.org/add-ons/ctrl-def/) | [PieroFra/def-controller-auto](https://github.com/PieroFra/def-controller-auto) | [Issues](https://github.com/PieroFra/def-controller-auto/issues) |
+| Auto Copy Transforms DEF (`A.C.T.D.`) | v1.3.2 | [Live listing](https://extensions.blender.org/add-ons/auto-copy-transforms-def/) | [PieroFra/auto-copy-transforms-def](https://github.com/PieroFra/auto-copy-transforms-def) | [Issues](https://github.com/PieroFra/auto-copy-transforms-def/issues) |
+| Intelligent UV Mapping | v0.36.3 | *GitHub Release* ([v0.36.3](https://github.com/PieroFra/intelligent_uv/releases/tag/v0.36.3), optional RizomUV bridge) | [PieroFra/intelligent_uv](https://github.com/PieroFra/intelligent_uv) | [Issues](https://github.com/PieroFra/intelligent_uv/issues) |
+| FlexForge | v1.0.1 | - | [PieroFra/FlexForge](https://github.com/PieroFra/FlexForge) | [Issues](https://github.com/PieroFra/FlexForge/issues) |<!-- AUTO-VERSIONS:END -->
 
 ### BBone to Bones (v0.2.1)
 
 Converts Blender Bendy Bones (`bbone_segments > 1`) into game-ready bone chains (`<name>_seg_00..XX`) with curved joint boundary blending (`< 0.001 m`), one-click deform-only influence cap, non-destructive `Revert to BBones`, and 5 engine export presets (`UNITY`, `UNITY_GLTF`, `UNREAL`, `UNREAL_GLTF`, `GODOT`). Approved and live on [Blender Extensions](https://extensions.blender.org/add-ons/bbone-to-bones/) and published as [GitHub Release v0.2.1](https://github.com/PieroFra/bbone-to-bones/releases/tag/v0.2.1).
 
-### DEF Controller Auto (`CTRL_DEF` v0.3.3)
+### DEF Controller Auto (`CTRL_DEF` v0.5.2)
 
 Generates tracked, color-coded FK controllers with shared custom shapes from the `DEF_` chain. Zero dependency cycles, deterministic naming, and a 1-click synergy with Auto Copy Transforms DEF for a complete controller + constraint pipeline.
 
-### Auto Copy Transforms DEF (`A.C.T.D.` v1.3.1)
+### Auto Copy Transforms DEF (`A.C.T.D.` v1.3.2)
 
 Deterministic automation of Copy Transforms / Rotation / Location / Scale constraints between a source armature (`MCH_`) and destination armatures (`DEF_`, `ORG_`). Live preview, pattern learning, and a reversible JSON registry: nothing is baked in, everything can be undone. Approved on [Blender Extensions](https://extensions.blender.org/add-ons/auto-copy-transforms-def/) and indexed on the [XERJ Corpus Hub](https://hub.xerj.org/contributors/PieroFra).
 
@@ -66,6 +68,10 @@ Deterministic automation of Copy Transforms / Rotation / Location / Scale constr
 Automated UV unwrapping driven by curvature (VSA shape clustering), seam pinning, global texel density control, UDIM multi-tile workflows, and an optional bridge with RizomUV via Live Link, Lua scripting, or full automation.
 
 [GitHub Release v0.36.3](https://github.com/PieroFra/intelligent_uv/releases/tag/v0.36.3) | [Direct ZIP Download](https://github.com/PieroFra/intelligent_uv/releases/download/v0.36.3/intelligent_uv-0.36.3.zip) | [Documentation](https://github.com/PieroFra/intelligent_uv#readme)
+
+### FlexForge (v1.0.1)
+
+Pose-driven muscle deformation for game-ready rigs: muscle capsules with anatomical taper and directional bias, weight transfer and mirror with L/R mapping, influence cap (4 weights max), shape key and bounce baking, and a glTF export with engine round-trip checks on Godot and Unity. Verified by a 17-suite headless regression suite (189 checks) on Blender 4.2 LTS through 5.2.
 
 ## Demos
 
@@ -91,7 +97,7 @@ https://github.com/user-attachments/assets/01327fa9-2383-42e1-8653-909fab2f58db
 
 ## Roadmap & Active Maintenance
 
-All four projects are actively maintained with recurring verification passes:
+All five projects are actively maintained with recurring verification passes:
 
 - **BBone to Bones**: engine round-trip regression on Godot and Unity, and release archive SHA256 validation.
 

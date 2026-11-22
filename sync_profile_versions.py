@@ -32,6 +32,7 @@ PROJECTS = [
     ("CTRL_DEF", WORKSPACE / "CTRL_DEF" / "blender_manifest.toml", "PieroFra/def-controller-auto"),
     ("A.C.T.D.", WORKSPACE / "ACTD" / "packaging" / "blender_manifest.toml", "PieroFra/auto-copy-transforms-def"),
     ("intelligent_uv", WORKSPACE / "intelligent_uv" / "blender_manifest.toml", "PieroFra/intelligent_uv"),
+    ("FlexForge", Path(r"G:\Il mio Drive\ADDON BLENDER\FlexForge") / "flexforge" / "blender_manifest.toml", "PieroFra/FlexForge"),
 ]
 
 
