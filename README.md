@@ -25,10 +25,10 @@ Not sure which add-on to try first? Pick your workflow:
 The **Rigging Suite** consists of **3 independent rigging add-ons** (zero dependencies between them, automatically unified into a single **Rigging Suite** tab when installed together), **plus Intelligent UV Mapping** for texturing and game-engine UV prep. Pick your workflow:
 
 1. **Exporting Bendy Bones to Unity, Unreal or Godot?** -> **[BBone to Bones](https://extensions.blender.org/add-ons/bbone-to-bones/)** (`v0.2.1`)
-2. **Generating FK controllers from an existing `DEF_` skeleton?** -> **[DEF Controller Auto (`CTRL_DEF`)](https://extensions.blender.org/add-ons/ctrl-def/)** (`v0.3.3`)
-3. **Wiring `MCH_` / `ORG_` / `DEF_` constraints across one or two armatures?** -> **[Auto Copy Transforms DEF (`A.C.T.D.`)](https://extensions.blender.org/add-ons/auto-copy-transforms-def/)** (`v1.3.1`)
+2. **Generating FK controllers from an existing `DEF_` skeleton?** -> **[DEF Controller Auto (`CTRL_DEF`)](https://extensions.blender.org/add-ons/ctrl-def/)** (`v0.5.2`)
+3. **Wiring `MCH_` / `ORG_` / `DEF_` constraints across one or two armatures?** -> **[Auto Copy Transforms DEF (`A.C.T.D.`)](https://extensions.blender.org/add-ons/auto-copy-transforms-def/)** (`v1.3.2`)
 4. **Preparing meshes for baking or game engines?** -> **[Intelligent UV Mapping](https://github.com/PieroFra/intelligent_uv)** (`v0.36.3`)
-5. **Adding pose-driven muscles with capped weights to a game rig?** -> **[FlexForge](https://github.com/PieroFra/FlexForge)** (`v1.0.1`)
+5. **Adding pose-driven muscles with capped weights to a game rig?** -> **[FlexForge](https://github.com/PieroFra/FlexForge)** (`v1.0.2` Alpha, `v1.1.0` in Approval Queue)
 
 ## By the Numbers
 
@@ -49,7 +49,7 @@ Every project here ships with a deterministic headless regression suite, publish
 | DEF Controller Auto (`CTRL_DEF`) | v0.5.2 | [Live listing](https://extensions.blender.org/add-ons/ctrl-def/) | [PieroFra/def-controller-auto](https://github.com/PieroFra/def-controller-auto) | [Issues](https://github.com/PieroFra/def-controller-auto/issues) |
 | Auto Copy Transforms DEF (`A.C.T.D.`) | v1.3.2 | [Live listing](https://extensions.blender.org/add-ons/auto-copy-transforms-def/) | [PieroFra/auto-copy-transforms-def](https://github.com/PieroFra/auto-copy-transforms-def) | [Issues](https://github.com/PieroFra/auto-copy-transforms-def/issues) |
 | Intelligent UV Mapping | v0.36.3 | *GitHub Release* ([v0.36.3](https://github.com/PieroFra/intelligent_uv/releases/tag/v0.36.3), optional RizomUV bridge) | [PieroFra/intelligent_uv](https://github.com/PieroFra/intelligent_uv) | [Issues](https://github.com/PieroFra/intelligent_uv/issues) |
-| FlexForge | v1.0.2 | - | [PieroFra/FlexForge](https://github.com/PieroFra/FlexForge) | [Issues](https://github.com/PieroFra/FlexForge/issues) |<!-- AUTO-VERSIONS:END -->
+| FlexForge | v1.0.2 | *Alpha prerelease* — `v1.1.0` submitted to Blender Extensions Approval Queue | [PieroFra/FlexForge](https://github.com/PieroFra/FlexForge) | [Issues](https://github.com/PieroFra/FlexForge/issues) |<!-- AUTO-VERSIONS:END -->
 
 ### BBone to Bones (v0.2.1)
 
@@ -69,7 +69,7 @@ Automated UV unwrapping driven by curvature (VSA shape clustering), seam pinning
 
 [GitHub Release v0.36.3](https://github.com/PieroFra/intelligent_uv/releases/tag/v0.36.3) | [Direct ZIP Download](https://github.com/PieroFra/intelligent_uv/releases/download/v0.36.3/intelligent_uv-0.36.3.zip) | [Documentation](https://github.com/PieroFra/intelligent_uv#readme)
 
-### FlexForge (v1.0.2)
+### FlexForge (v1.0.2 Alpha, v1.1.0 in Approval Queue)
 
 Pose-driven muscle deformation for game-ready rigs: muscle capsules with anatomical taper and directional bias, weight transfer and mirror with L/R mapping, influence cap (4 weights max), shape key and bounce baking, and a glTF export with engine round-trip checks on Godot and Unity. Verified by a 17-suite headless regression suite (189 checks) on Blender 4.2 LTS through 5.2.
 
@@ -83,13 +83,13 @@ https://github.com/user-attachments/assets/d49f447e-81c0-4146-9226-3ae89dd0cf38
 
 https://github.com/user-attachments/assets/d5d18de4-0b35-4eca-9a22-9807d5ef4429
 
-[Vertical 9:16 cut](https://github.com/PieroFra/def-controller-auto/releases/download/v0.3.3/ctrldef_033_9x16.mp4)
+[Vertical 9:16 cut (v0.3.3)](https://github.com/PieroFra/def-controller-auto/releases/download/v0.3.3/ctrldef_033_9x16.mp4) — previous release
 
 ### Auto Copy Transforms DEF: constraint automation with live preview
 
 https://github.com/user-attachments/assets/c70e3be3-eef7-4e84-a163-6c28bcfa514c
 
-[Vertical 9:16 cut](https://github.com/PieroFra/auto-copy-transforms-def/releases/download/v1.3.1/actd_131_9x16.mp4)
+[Vertical 9:16 cut (v1.3.1)](https://github.com/PieroFra/auto-copy-transforms-def/releases/download/v1.3.1/actd_131_9x16.mp4) — previous release
 
 ### Intelligent UV Mapping: curvature-driven unwrap and texel density
 
