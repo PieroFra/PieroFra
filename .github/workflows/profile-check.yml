@@ -1,0 +1,26 @@
+name: Profile versions check
+
+on:
+  push:
+    paths:
+      - "README.md"
+      - "check_profile_versions.py"
+      - "sync_profile_versions.py"
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Gate PROFILE_CHECK (README vs GitHub releases)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          # Il runner ha solo il repo del profilo: il gate confronta le
+          # versioni scritte nel README con le release GitHub pubblicate.
+          # --root punta alla cartella vuota (fallback tag non usato).
+          python3 check_profile_versions.py --root "${{ github.workspace }}"
