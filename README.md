@@ -27,8 +27,8 @@ The **Rigging Suite** consists of **3 independent rigging add-ons** (zero depend
 1. **Exporting Bendy Bones to Unity, Unreal or Godot?** -> **[BBone to Bones](https://extensions.blender.org/add-ons/bbone-to-bones/)** (`v0.2.1`)
 2. **Generating FK controllers from an existing `DEF_` skeleton?** -> **[DEF Controller Auto (`CTRL_DEF`)](https://extensions.blender.org/add-ons/ctrl-def/)** (`v0.5.2`)
 3. **Wiring `MCH_` / `ORG_` / `DEF_` constraints across one or two armatures?** -> **[Auto Copy Transforms DEF (`A.C.T.D.`)](https://extensions.blender.org/add-ons/auto-copy-transforms-def/)** (`v1.3.2`)
-4. **Preparing meshes for baking or game engines?** -> **[Intelligent UV Mapping](https://github.com/PieroFra/intelligent_uv)** (`v0.36.3`)
-5. **Adding pose-driven muscles with capped weights to a game rig?** -> **[FlexForge](https://github.com/PieroFra/FlexForge)** (`v1.0.2` Alpha, `v1.1.0` in Approval Queue)
+4. **Preparing meshes for baking or game engines?** -> **[Intelligent UV Mapping](https://github.com/PieroFra/intelligent_uv)** (`v0.39.0`)
+5. **Adding pose-driven muscles with capped weights to a game rig?** -> **[FlexForge](https://github.com/PieroFra/FlexForge)** (`v1.6.1`)
 
 ## By the Numbers
 
@@ -38,7 +38,7 @@ Every project here ships with a deterministic headless regression suite, publish
 |---|---|
 | **Blender Compatibility** | Blender `4.2 LTS` through `5.2 LTS` (officially tested headless & GUI on 5.2 LTS) |
 | **Automated Headless Verification** | **828+ verified checks**: `652` in 12 suites on Auto Copy Transforms DEF, `146` in 29 suites on Intelligent UV (CI on Blender 4.2 & 5.2), `24+` headless checks plus ZIP install and Godot/Unity round-trip on BBone to Bones, `6` e2e checks on CTRL_DEF |
-| **Official Blender Extensions** | **3 approved & live** (`bbone-to-bones`, `ctrl-def`, `auto-copy-transforms-def`), **0 external runtime dependencies** (100% Python stdlib + `bpy`) |
+| **Official Blender Extensions** | **4 approved & live** (`bbone-to-bones`, `ctrl-def`, `auto-copy-transforms-def`, `flexforge`), **0 external runtime dependencies** (100% Python stdlib + `bpy`) |
 
 ## Add-ons
 
@@ -48,8 +48,8 @@ Every project here ships with a deterministic headless regression suite, publish
 | BBone to Bones | v0.2.1 | [Live listing](https://extensions.blender.org/add-ons/bbone-to-bones/) | [PieroFra/bbone-to-bones](https://github.com/PieroFra/bbone-to-bones) | [Issues](https://github.com/PieroFra/bbone-to-bones/issues) |
 | DEF Controller Auto (`CTRL_DEF`) | v0.5.2 | [Live listing](https://extensions.blender.org/add-ons/ctrl-def/) | [PieroFra/def-controller-auto](https://github.com/PieroFra/def-controller-auto) | [Issues](https://github.com/PieroFra/def-controller-auto/issues) |
 | Auto Copy Transforms DEF (`A.C.T.D.`) | v1.3.2 | [Live listing](https://extensions.blender.org/add-ons/auto-copy-transforms-def/) | [PieroFra/auto-copy-transforms-def](https://github.com/PieroFra/auto-copy-transforms-def) | [Issues](https://github.com/PieroFra/auto-copy-transforms-def/issues) |
-| Intelligent UV Mapping | v0.36.3 | *GitHub Release* ([v0.36.3](https://github.com/PieroFra/intelligent_uv/releases/tag/v0.36.3), optional RizomUV bridge) | [PieroFra/intelligent_uv](https://github.com/PieroFra/intelligent_uv) | [Issues](https://github.com/PieroFra/intelligent_uv/issues) |
-| FlexForge | v1.0.2 | *Alpha prerelease* — `v1.1.0` submitted to Blender Extensions Approval Queue | [PieroFra/FlexForge](https://github.com/PieroFra/FlexForge) | [Issues](https://github.com/PieroFra/FlexForge/issues) |<!-- AUTO-VERSIONS:END -->
+| Intelligent UV Mapping | v0.39.0 | *GitHub Release* ([v0.39.0](https://github.com/PieroFra/intelligent_uv/releases/tag/v0.39.0), optional RizomUV bridge) | [PieroFra/intelligent_uv](https://github.com/PieroFra/intelligent_uv) | [Issues](https://github.com/PieroFra/intelligent_uv/issues) |
+| FlexForge | v1.6.1 | [Live listing](https://extensions.blender.org/add-ons/flexforge/) | [PieroFra/FlexForge](https://github.com/PieroFra/FlexForge) | [Issues](https://github.com/PieroFra/FlexForge/issues) |<!-- AUTO-VERSIONS:END -->
 
 ### BBone to Bones (v0.2.1)
 
@@ -63,15 +63,15 @@ Generates tracked, color-coded FK controllers with shared custom shapes from the
 
 Deterministic automation of Copy Transforms / Rotation / Location / Scale constraints between a source armature (`MCH_`) and destination armatures (`DEF_`, `ORG_`). Live preview, pattern learning, and a reversible JSON registry: nothing is baked in, everything can be undone. Approved on [Blender Extensions](https://extensions.blender.org/add-ons/auto-copy-transforms-def/) and indexed on the [XERJ Corpus Hub](https://hub.xerj.org/contributors/PieroFra).
 
-### Intelligent UV Mapping (v0.36.3)
+### Intelligent UV Mapping (v0.39.0)
 
 Automated UV unwrapping driven by curvature (VSA shape clustering), seam pinning, global texel density control, UDIM multi-tile workflows, and an optional bridge with RizomUV via Live Link, Lua scripting, or full automation.
 
-[GitHub Release v0.36.3](https://github.com/PieroFra/intelligent_uv/releases/tag/v0.36.3) | [Direct ZIP Download](https://github.com/PieroFra/intelligent_uv/releases/download/v0.36.3/intelligent_uv-0.36.3.zip) | [Documentation](https://github.com/PieroFra/intelligent_uv#readme)
+[GitHub Release v0.39.0](https://github.com/PieroFra/intelligent_uv/releases/tag/v0.39.0) | [Direct ZIP Download](https://github.com/PieroFra/intelligent_uv/releases/download/v0.39.0/intelligent_uv-0.39.0.zip) | [Documentation](https://github.com/PieroFra/intelligent_uv#readme)
 
-### FlexForge (v1.0.2 Alpha, v1.1.0 in Approval Queue)
+### FlexForge (v1.6.1)
 
-Pose-driven muscle deformation for game-ready rigs: muscle capsules with anatomical taper and directional bias, weight transfer and mirror with L/R mapping, influence cap (4 weights max), shape key and bounce baking, and a glTF export with engine round-trip checks on Godot and Unity. Verified by a 17-suite headless regression suite (189 checks) on Blender 4.2 LTS through 5.2.
+Pose-driven muscle deformation for game-ready rigs: muscle capsules with anatomical taper and directional bias, weight transfer and mirror with L/R mapping, influence cap (4 weights max), shape key and bounce baking, and a glTF export with engine round-trip checks on Godot and Unity. Approved and live on [Blender Extensions](https://extensions.blender.org/add-ons/flexforge/). Verified by a headless regression suite (281 checks) on Blender 4.2 - 5.2 LTS.
 
 ## Demos
 
@@ -112,7 +112,7 @@ I am open to collaborations, Python/Blender tool development, technical art pipe
 > **What rigging or UV step is still slowing you down?** Open an issue on any tracker with the workflow you want automated next.
 
 - **GitHub Issues & Inquiries**: [@PieroFra](https://github.com/PieroFra) on GitHub (or open an issue on the relevant repository tracker)
-- **Blender Extensions**: [BBone to Bones](https://extensions.blender.org/add-ons/bbone-to-bones/) (approved & live) | [CTRL_DEF](https://extensions.blender.org/add-ons/ctrl-def/) (approved & live) | [A.C.T.D.](https://extensions.blender.org/add-ons/auto-copy-transforms-def/) (approved & live) | [Author profile](https://extensions.blender.org/author/96040/)
+- **Blender Extensions**: [BBone to Bones](https://extensions.blender.org/add-ons/bbone-to-bones/) (approved & live) | [CTRL_DEF](https://extensions.blender.org/add-ons/ctrl-def/) (approved & live) | [A.C.T.D.](https://extensions.blender.org/add-ons/auto-copy-transforms-def/) (approved & live) | [FlexForge](https://extensions.blender.org/add-ons/flexforge/) (approved & live) | [Author profile](https://extensions.blender.org/author/96040/)
 - **XERJ Corpus Hub**: [hub.xerj.org/contributors/PieroFra](https://hub.xerj.org/contributors/PieroFra)
 - **Reddit**: [u/Previous-Nebula7736](https://www.reddit.com/user/Previous-Nebula7736/) (release posts and workflow threads on `r/blender`)
 - **ArtStation**: [artstation.com/pierofra](https://www.artstation.com/pierofra/)
