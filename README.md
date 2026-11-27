@@ -3,7 +3,7 @@
 
 [![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/PieroFra/badge.svg)](https://hub.xerj.org/contributors/PieroFra)
 [![Blender](https://img.shields.io/badge/Blender-4.2%20LTS--5.2%2B-EA7600?logo=blender&logoColor=white)](https://www.blender.org/)
-[![Automated Checks](https://img.shields.io/badge/Automated%20Checks-828%2B%20verified%20checks-2EA043)](#by-the-numbers)
+[![Automated Checks](https://img.shields.io/badge/Automated%20Checks-1109%2B%20verified%20checks-2EA043)](#by-the-numbers)
 [![License](https://img.shields.io/badge/License-GPL--3.0--or--later-blue)](https://www.gnu.org/licenses/gpl-3.0.html)
 
 > **I build production-ready Blender tools that make rigging and UV workflows faster, safer and reversible.**
@@ -37,7 +37,7 @@ Every project here ships with a deterministic headless regression suite, publish
 | Metric | Value |
 |---|---|
 | **Blender Compatibility** | Blender `4.2 LTS` through `5.2 LTS` (officially tested headless & GUI on 5.2 LTS) |
-| **Automated Headless Verification** | **828+ verified checks**: `652` in 12 suites on Auto Copy Transforms DEF, `146` in 29 suites on Intelligent UV (CI on Blender 4.2 & 5.2), `24+` headless checks plus ZIP install and Godot/Unity round-trip on BBone to Bones, `6` e2e checks on CTRL_DEF |
+| **Automated Headless Verification** | **1109+ verified checks**: `652` in 12 suites on Auto Copy Transforms DEF, `146` in 29 suites on Intelligent UV (CI on Blender 4.2 & 5.2), `24+` headless checks plus ZIP install and Godot/Unity round-trip on BBone to Bones, `6` e2e checks on CTRL_DEF, `281` headless checks on FlexForge (Blender 4.2 - 5.2 LTS) |
 | **Official Blender Extensions** | **4 approved & live** (`bbone-to-bones`, `ctrl-def`, `auto-copy-transforms-def`, `flexforge`), **0 external runtime dependencies** (100% Python stdlib + `bpy`) |
 
 ## Add-ons
