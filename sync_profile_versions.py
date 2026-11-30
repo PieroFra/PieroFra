@@ -35,6 +35,12 @@ PROJECTS = [
     ("FlexForge", WORKSPACE / "FlexForge" / "flexforge" / "blender_manifest.toml", "PieroFra/FlexForge"),
 ]
 
+# Progetti la cui versione live si distribuisce solo su Blender Extensions:
+# per FlexForge la 1.6.1 e' approvata e installabile dall'elenco estensioni,
+# mentre su GitHub non esiste una release con quel tag (le ultime sono la
+# 1.0.2 e la 1.2.0-alpha). Per questi il manifest e' la fonte corretta.
+MANIFEST_AUTHORITATIVE = {"FlexForge"}
+
 
 def read_version(manifest_path: Path) -> str:
     """Estrae 'version = "X.Y.Z"' da un blender_manifest.toml (solo stdlib)."""
@@ -101,15 +107,23 @@ def main() -> int:
         if repo.name == "packaging":
             repo = repo.parent
         try:
+            nel_manifest = read_version(manifest)
+        except (OSError, ValueError):
+            nel_manifest = None
+
+        if name in MANIFEST_AUTHORITATIVE:
+            if not nel_manifest:
+                print("SYNC_VERSIONS_FAIL | versione di manifest non leggibile: %s" % name)
+                return 1
+            versions[name] = nel_manifest
+            continue
+
+        try:
             versions[name] = read_published_version(slug, repo)
         except (OSError, ValueError) as exc:
             print("SYNC_VERSIONS_FAIL | versione pubblicata non leggibile: %s | %s" % (name, exc))
             return 1
         # se il manifest e' avanti rispetto alla release, e' lavoro non pubblicato
-        try:
-            nel_manifest = read_version(manifest)
-        except (OSError, ValueError):
-            nel_manifest = None
         if nel_manifest and nel_manifest != versions[name]:
             avvisi.append("%s: manifest %s, ultima release %s (non pubblicata)"
                           % (name, nel_manifest, versions[name]))
