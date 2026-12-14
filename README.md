@@ -2,7 +2,7 @@
 
 [![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/PieroFra/badge.svg)](https://hub.xerj.org/contributors/PieroFra)
 [![Blender](https://img.shields.io/badge/Blender-4.2%20LTS--5.2%2B-EA7600?logo=blender&logoColor=white)](https://www.blender.org/)
-[![Automated Checks](https://img.shields.io/badge/Automated%20Checks-1%2C735%20verified%20checks-2EA043)](#by-the-numbers)
+[![Automated Checks](https://img.shields.io/badge/Automated%20Checks-1%2C792%20verified%20checks-2EA043)](#by-the-numbers)
 [![License](https://img.shields.io/badge/License-GPL--3.0--or--later-blue)](https://www.gnu.org/licenses/gpl-3.0.html)
 
 Free, GPL-3.0-or-later Blender add-ons for rigging, muscle deformation, weight cleanup, and curvature-based UV mapping (Blender 4.2 LTS through 5.2+).
@@ -23,7 +23,7 @@ The Rigging Suite groups 3 standalone rigging add-ons (zero dependencies between
 1. **Exporting Bendy Bones to Unity, Unreal, or Godot:** **[BBone to Bones](https://extensions.blender.org/add-ons/bbone-to-bones/)** (`v1.0.1`)
 2. **Generating multi-layer FK/IK controllers from any skeleton (`DEF_` or selected bones):** **[Auto Rig Layers (`CTRL_DEF`)](https://extensions.blender.org/add-ons/ctrl-def/)** (`v1.1.1`)
 3. **Wiring `MCH_` / `ORG_` / `DEF_` constraints across one or two armatures:** **[Auto Copy Transforms DEF (`A.C.T.D.`)](https://extensions.blender.org/add-ons/auto-copy-transforms-def/)** (`v1.6.1`)
-4. **Preparing meshes for baking or game engines:** **[Intelligent UV Mapping](https://extensions.blender.org/add-ons/intelligent-uv/)** (`v1.1.0`)
+4. **Preparing meshes for baking or game engines:** **[Intelligent UV Mapping](https://extensions.blender.org/add-ons/intelligent-uv/)** (`v1.2.0`)
 5. **Adding pose-driven muscles with capped weights to a game rig:** **[FlexForge](https://extensions.blender.org/add-ons/flexforge/)** (`v1.6.2`)
 
 ## By the Numbers
@@ -33,7 +33,7 @@ Each repository ships a headless regression suite running inside Blender, releas
 | Metric | Value |
 |---|---|
 | Blender compatibility | Blender `4.2 LTS` through `5.2 LTS` (verified headless and in Blender 5.2 LTS GUI) |
-| Automated headless checks | 1,735 verified checks across all five add-ons (`944` across 20 suites on A.C.T.D. with glTF export/reimport, UI probe 77 labels `flagged=0`, and Blender 5.2 GUI gate 18/18 operators; `303` across 27 suites on FlexForge with Blender 5.2 GUI gate 15/15 operators; `266` across 52 suites on Intelligent UV Mapping including smoke 14 and pipeline 13, Blender 4.2/5.2 Linux and Windows CI, UI probe 92 labels `flagged=0`, `G3_NATIVE OK`, and Blender 5.2 GUI gate; `143` across 16 suites on BBone to Bones with Godot/Unity checks, UI probe 43 labels `flagged=0`, and Blender 5.2 GUI gate 11/11 operators; `79` checks on CTRL_DEF with 71 functional + 8 snapshot/diff, UI probe 56 labels `flagged=0`, and Blender 5.2 GUI gate 17/17 steps) |
+| Automated headless checks | 1,792 verified checks across all five add-ons (`944` across 20 suites on A.C.T.D. with glTF export/reimport, UI probe 77 labels `flagged=0`, and Blender 5.2 GUI gate 18/18 operators; `323` across 57 suites on Intelligent UV Mapping including SLIM, Checker QA, Flipped UV repair, World Z-Up/Pin pack, 22-check bug hunt, UI probe 102 labels `flagged=0`, and `G3_NATIVE OK`; `303` across 27 suites on FlexForge with Blender 5.2 GUI gate 15/15 operators; `143` across 16 suites on BBone to Bones with Godot/Unity checks, UI probe 43 labels `flagged=0`, and Blender 5.2 GUI gate 11/11 operators; `79` checks on CTRL_DEF with 71 functional + 8 snapshot/diff, UI probe 56 labels `flagged=0`, and Blender 5.2 GUI gate 17/17 steps) |
 | Blender Extensions | 5 approved listings (`bbone-to-bones`, `ctrl-def`, `auto-copy-transforms-def`, `intelligent-uv`, `flexforge`), 0 external runtime dependencies (Python stdlib + `bpy`) |
 
 ## Add-ons
@@ -44,7 +44,7 @@ Each repository ships a headless regression suite running inside Blender, releas
 | BBone to Bones | v1.0.1 | [Approved (`v1.0.1`)](https://extensions.blender.org/add-ons/bbone-to-bones/) | [PieroFra/bbone-to-bones](https://github.com/PieroFra/bbone-to-bones) | [Issues](https://github.com/PieroFra/bbone-to-bones/issues) |
 | Auto Rig Layers (`CTRL_DEF`) | v1.1.1 | [Approved (`v1.1.1`)](https://extensions.blender.org/add-ons/ctrl-def/) | [PieroFra/def-controller-auto](https://github.com/PieroFra/def-controller-auto) | [Issues](https://github.com/PieroFra/def-controller-auto/issues) |
 | Auto Copy Transforms DEF (`A.C.T.D.`) | v1.6.1 | [Approved (`v1.6.1`)](https://extensions.blender.org/add-ons/auto-copy-transforms-def/) | [PieroFra/auto-copy-transforms-def](https://github.com/PieroFra/auto-copy-transforms-def) | [Issues](https://github.com/PieroFra/auto-copy-transforms-def/issues) |
-| Intelligent UV Mapping | v1.1.0 | [Approved (`v1.1.0`)](https://extensions.blender.org/add-ons/intelligent-uv/) | [PieroFra/intelligent_uv](https://github.com/PieroFra/intelligent_uv) | [Issues](https://github.com/PieroFra/intelligent_uv/issues) |
+| Intelligent UV Mapping | v1.2.0 | [Approved (`v1.2.0`)](https://extensions.blender.org/add-ons/intelligent-uv/) | [PieroFra/intelligent_uv](https://github.com/PieroFra/intelligent_uv) | [Issues](https://github.com/PieroFra/intelligent_uv/issues) |
 | FlexForge | v1.6.2 | [Approved (`v1.6.2`)](https://extensions.blender.org/add-ons/flexforge/) | [PieroFra/FlexForge](https://github.com/PieroFra/FlexForge) | [Issues](https://github.com/PieroFra/FlexForge/issues) |<!-- AUTO-VERSIONS:END -->
 
 ### BBone to Bones (v1.0.1)
@@ -59,11 +59,11 @@ Generates tracked multi-layer FK/IK control rigs (`DEF -> ORG -> MCH -> CTRL` an
 
 Automates Copy Transforms, Rotation, Location, and Scale constraints within one armature or across two armatures, with token/LCS/regex mapping, live preview, pattern learning, a reversible JSON registry, faithful backup/restore, and Bake & Export prep verified by real glTF round-trip tests. Approved on [Blender Extensions](https://extensions.blender.org/add-ons/auto-copy-transforms-def/) and indexed on the [XERJ Corpus Hub](https://hub.xerj.org/contributors/PieroFra).
 
-### Intelligent UV Mapping (v1.1.0)
+### Intelligent UV Mapping (v1.2.0)
 
-Automated UV unwrapping driven by curvature (VSA shape clustering), seam pinning, real fill-ratio scaling (`target_coverage`), global texel density normalization, single-material and multi-material UDIM packing, explicit UV layer ownership (with 8-UV-layer guards), multi-mesh preview & last-run summary, linked-mesh batching, a headless `api.run_pipeline` entry point, and an optional RizomUV bridge in the GitHub release edition. Verified across 52 suites (`266` checks) on Blender `4.2` and `5.2` (Linux and Windows CI), `G3_NATIVE OK` native extension build, UI probe (`92` labels, `flagged=0`), and Blender 5.2 GUI gate. Approved on [Blender Extensions](https://extensions.blender.org/add-ons/intelligent-uv/) (`v1.1.0` native edition) and published at [GitHub Release v1.1.0](https://github.com/PieroFra/intelligent_uv/releases/tag/v1.1.0).
+Automated UV unwrapping driven by curvature (VSA shape clustering), SLIM (`MINIMUM_STRETCH`) unwrap with Blender 4.2 fallback, 1-click Checker Material & Stretch Map QA toggles, Flipped UV / self-fold detection and auto-repair, World Z-Up orientation, Pack Rotation & Pinned UV lock, real fill-ratio scaling (`target_coverage`), global texel density normalization, single-material and multi-material UDIM packing, explicit UV layer ownership (with 8-UV-layer guards), multi-mesh preview & last-run summary, a headless `api.run_pipeline` entry point, and an optional RizomUV bridge in the GitHub release edition. Verified across 57 suites (`323` checks) on Blender `5.2.0 LTS`, `G3_NATIVE OK` native extension build, and UI probe (`102` labels, `flagged=0`). Approved on [Blender Extensions](https://extensions.blender.org/add-ons/intelligent-uv/) (`v1.2.0` native edition) and published at [GitHub Release v1.2.0](https://github.com/PieroFra/intelligent_uv/releases/tag/v1.2.0).
 
-[Blender Extensions](https://extensions.blender.org/add-ons/intelligent-uv/) | [GitHub Release v1.1.0](https://github.com/PieroFra/intelligent_uv/releases/tag/v1.1.0) | [Documentation](https://github.com/PieroFra/intelligent_uv#readme)
+[Blender Extensions](https://extensions.blender.org/add-ons/intelligent-uv/) | [GitHub Release v1.2.0](https://github.com/PieroFra/intelligent_uv/releases/tag/v1.2.0) | [Documentation](https://github.com/PieroFra/intelligent_uv#readme)
 
 ### FlexForge (v1.6.2)
 
