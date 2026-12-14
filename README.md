@@ -2,15 +2,15 @@
 
 [![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/PieroFra/badge.svg)](https://hub.xerj.org/contributors/PieroFra)
 [![Blender](https://img.shields.io/badge/Blender-4.2%20LTS--5.2%2B-EA7600?logo=blender&logoColor=white)](https://www.blender.org/)
-[![Automated Checks](https://img.shields.io/badge/Automated%20Checks-1%2C724%20verified%20checks-2EA043)](#by-the-numbers)
+[![Automated Checks](https://img.shields.io/badge/Automated%20Checks-1%2C735%20verified%20checks-2EA043)](#by-the-numbers)
 [![License](https://img.shields.io/badge/License-GPL--3.0--or--later-blue)](https://www.gnu.org/licenses/gpl-3.0.html)
 
 Free, GPL-3.0-or-later Blender add-ons for rigging, muscle deformation, weight cleanup, and curvature-based UV mapping (Blender 4.2 LTS through 5.2+).
 
 CS & Game Dev student working on Technical Art tools and Blender Python add-ons.
 
-Featured project: [BBone to Bones (`v1.0.0`)](https://github.com/PieroFra/bbone-to-bones/releases/tag/v1.0.0) converts Blender Bendy Bones (`bbone_segments > 1`) into game-ready bone chains (`<name>_seg_00..XX`) with curved joint boundary blending (`< 0.001 m`), a deform-only influence cap, non-destructive `Revert to BBones`, and 5 engine export presets (`UNITY`, `UNITY_GLTF`, `UNREAL`, `UNREAL_GLTF`, `GODOT`).  
-[Vertical 9:16 MP4 (v0.2.1 demo)](https://github.com/PieroFra/bbone-to-bones/releases/download/v0.2.1/bbone_021_9x16.mp4) | [Blender Extensions](https://extensions.blender.org/add-ons/bbone-to-bones/) | [GitHub Release v1.0.0](https://github.com/PieroFra/bbone-to-bones/releases/tag/v1.0.0) | [Documentation](https://github.com/PieroFra/bbone-to-bones#readme)
+Featured project: [BBone to Bones (`v1.0.1`)](https://github.com/PieroFra/bbone-to-bones/releases/tag/v1.0.1) converts Blender Bendy Bones (`bbone_segments > 1`) into game-ready bone chains (`<name>_seg_00..XX`) with curved joint boundary blending (`< 0.001 m`), a deform-only influence cap, non-destructive `Revert to BBones`, and 5 engine export presets (`UNITY`, `UNITY_GLTF`, `UNREAL`, `UNREAL_GLTF`, `GODOT`).  
+[Vertical 9:16 MP4 (v0.2.1 demo)](https://github.com/PieroFra/bbone-to-bones/releases/download/v0.2.1/bbone_021_9x16.mp4) | [Blender Extensions](https://extensions.blender.org/add-ons/bbone-to-bones/) | [GitHub Release v1.0.1](https://github.com/PieroFra/bbone-to-bones/releases/tag/v1.0.1) | [Documentation](https://github.com/PieroFra/bbone-to-bones#readme)
 
 ## Blender Add-on Suite (5 Free GPL-3.0-or-later Add-ons)
 
@@ -18,13 +18,13 @@ https://github.com/user-attachments/assets/fe5c3579-d9e1-4ee6-a5ea-b08252c45f19
 
 ## Start Here
 
-The Rigging Suite groups 3 standalone rigging add-ons (zero dependencies between them; when installed together they share a single Rigging Suite sidebar tab), alongside FlexForge for pose-driven muscle deformation and Intelligent UV Mapping for UV prep. Pick the tool matching your step:
+The Rigging Suite groups 3 standalone rigging add-ons (zero dependencies between them), alongside FlexForge for pose-driven muscle deformation and Intelligent UV Mapping for UV prep. Pick the tool matching your step:
 
-1. **Exporting Bendy Bones to Unity, Unreal, or Godot:** **[BBone to Bones](https://extensions.blender.org/add-ons/bbone-to-bones/)** (`v1.0.0`)
-2. **Generating FK/IK controllers from an existing `DEF_` skeleton:** **[DEF Controller Auto (`CTRL_DEF`)](https://extensions.blender.org/add-ons/ctrl-def/)** (`v1.0.0`)
-3. **Wiring `MCH_` / `ORG_` / `DEF_` constraints across one or two armatures:** **[Auto Copy Transforms DEF (`A.C.T.D.`)](https://extensions.blender.org/add-ons/auto-copy-transforms-def/)** (`v1.6.0`)
-4. **Preparing meshes for baking or game engines:** **[Intelligent UV Mapping](https://extensions.blender.org/add-ons/intelligent-uv/)** (`v1.0.0`)
-5. **Adding pose-driven muscles with capped weights to a game rig:** **[FlexForge](https://github.com/PieroFra/FlexForge)** (`v1.6.2`)
+1. **Exporting Bendy Bones to Unity, Unreal, or Godot:** **[BBone to Bones](https://extensions.blender.org/add-ons/bbone-to-bones/)** (`v1.0.1`)
+2. **Generating multi-layer FK/IK controllers from any skeleton (`DEF_` or selected bones):** **[Auto Rig Layers (`CTRL_DEF`)](https://extensions.blender.org/add-ons/ctrl-def/)** (`v1.1.1`)
+3. **Wiring `MCH_` / `ORG_` / `DEF_` constraints across one or two armatures:** **[Auto Copy Transforms DEF (`A.C.T.D.`)](https://extensions.blender.org/add-ons/auto-copy-transforms-def/)** (`v1.6.1`)
+4. **Preparing meshes for baking or game engines:** **[Intelligent UV Mapping](https://extensions.blender.org/add-ons/intelligent-uv/)** (`v1.1.0`)
+5. **Adding pose-driven muscles with capped weights to a game rig:** **[FlexForge](https://extensions.blender.org/add-ons/flexforge/)** (`v1.6.2`)
 
 ## By the Numbers
 
@@ -33,7 +33,7 @@ Each repository ships a headless regression suite running inside Blender, releas
 | Metric | Value |
 |---|---|
 | Blender compatibility | Blender `4.2 LTS` through `5.2 LTS` (verified headless and in Blender 5.2 LTS GUI) |
-| Automated headless checks | 1,724 verified checks across all five add-ons (`944` across 20 suites on A.C.T.D. with glTF export/reimport, UI probe 77 labels `flagged=0`, and Blender 5.2 GUI gate 18/18 operators; `303` across 27 suites on FlexForge with Blender 5.2 GUI gate 15/15 operators; `262` across 51 suites on Intelligent UV Mapping including smoke 14 and pipeline 13, Blender 4.2.23/5.2.3 Linux and Windows CI, UI probe 91 labels `flagged=0`, `G3_NATIVE OK`, and Blender 5.2 GUI gate; `143` across 16 suites on BBone to Bones with Godot/Unity checks, UI probe 43 labels `flagged=0`, and Blender 5.2 GUI gate 11/11 operators; `72` checks on CTRL_DEF with 64 functional + 8 snapshot/diff, UI probe 56 labels `flagged=0`, and Blender 5.2 GUI gate 17/17 steps) |
+| Automated headless checks | 1,735 verified checks across all five add-ons (`944` across 20 suites on A.C.T.D. with glTF export/reimport, UI probe 77 labels `flagged=0`, and Blender 5.2 GUI gate 18/18 operators; `303` across 27 suites on FlexForge with Blender 5.2 GUI gate 15/15 operators; `266` across 52 suites on Intelligent UV Mapping including smoke 14 and pipeline 13, Blender 4.2/5.2 Linux and Windows CI, UI probe 92 labels `flagged=0`, `G3_NATIVE OK`, and Blender 5.2 GUI gate; `143` across 16 suites on BBone to Bones with Godot/Unity checks, UI probe 43 labels `flagged=0`, and Blender 5.2 GUI gate 11/11 operators; `79` checks on CTRL_DEF with 71 functional + 8 snapshot/diff, UI probe 56 labels `flagged=0`, and Blender 5.2 GUI gate 17/17 steps) |
 | Blender Extensions | 5 approved listings (`bbone-to-bones`, `ctrl-def`, `auto-copy-transforms-def`, `intelligent-uv`, `flexforge`), 0 external runtime dependencies (Python stdlib + `bpy`) |
 
 ## Add-ons
@@ -41,29 +41,29 @@ Each repository ships a headless regression suite running inside Blender, releas
 <!-- AUTO-VERSIONS:START -->
 | Add-on | Version | Extensions | Repo | Tracker |
 |---|---|---|---|---|
-| BBone to Bones | v1.0.0 | [Approved (`v1.0.0`)](https://extensions.blender.org/add-ons/bbone-to-bones/) | [PieroFra/bbone-to-bones](https://github.com/PieroFra/bbone-to-bones) | [Issues](https://github.com/PieroFra/bbone-to-bones/issues) |
-| DEF Controller Auto (`CTRL_DEF`) | v1.0.0 | [Approved (`v1.0.0`)](https://extensions.blender.org/add-ons/ctrl-def/) | [PieroFra/def-controller-auto](https://github.com/PieroFra/def-controller-auto) | [Issues](https://github.com/PieroFra/def-controller-auto/issues) |
-| Auto Copy Transforms DEF (`A.C.T.D.`) | v1.6.0 | [Approved (`v1.6.0`)](https://extensions.blender.org/add-ons/auto-copy-transforms-def/) | [PieroFra/auto-copy-transforms-def](https://github.com/PieroFra/auto-copy-transforms-def) | [Issues](https://github.com/PieroFra/auto-copy-transforms-def/issues) |
-| Intelligent UV Mapping | v1.0.0 | [Approved (`v1.0.0`)](https://extensions.blender.org/add-ons/intelligent-uv/) | [PieroFra/intelligent_uv](https://github.com/PieroFra/intelligent_uv) | [Issues](https://github.com/PieroFra/intelligent_uv/issues) |
+| BBone to Bones | v1.0.1 | [Approved (`v1.0.1`)](https://extensions.blender.org/add-ons/bbone-to-bones/) | [PieroFra/bbone-to-bones](https://github.com/PieroFra/bbone-to-bones) | [Issues](https://github.com/PieroFra/bbone-to-bones/issues) |
+| Auto Rig Layers (`CTRL_DEF`) | v1.1.1 | [Approved (`v1.1.1`)](https://extensions.blender.org/add-ons/ctrl-def/) | [PieroFra/def-controller-auto](https://github.com/PieroFra/def-controller-auto) | [Issues](https://github.com/PieroFra/def-controller-auto/issues) |
+| Auto Copy Transforms DEF (`A.C.T.D.`) | v1.6.1 | [Approved (`v1.6.1`)](https://extensions.blender.org/add-ons/auto-copy-transforms-def/) | [PieroFra/auto-copy-transforms-def](https://github.com/PieroFra/auto-copy-transforms-def) | [Issues](https://github.com/PieroFra/auto-copy-transforms-def/issues) |
+| Intelligent UV Mapping | v1.1.0 | [Approved (`v1.1.0`)](https://extensions.blender.org/add-ons/intelligent-uv/) | [PieroFra/intelligent_uv](https://github.com/PieroFra/intelligent_uv) | [Issues](https://github.com/PieroFra/intelligent_uv/issues) |
 | FlexForge | v1.6.2 | [Approved (`v1.6.2`)](https://extensions.blender.org/add-ons/flexforge/) | [PieroFra/FlexForge](https://github.com/PieroFra/FlexForge) | [Issues](https://github.com/PieroFra/FlexForge/issues) |<!-- AUTO-VERSIONS:END -->
 
-### BBone to Bones (v1.0.0)
+### BBone to Bones (v1.0.1)
 
-Converts Blender Bendy Bones (`bbone_segments > 1`) into game-ready bone chains (`<name>_seg_00..XX`) with curved joint boundary blending (`< 0.001 m`), a deform-only influence cap, non-destructive `Revert to BBones` (including dead keyframe cleanup across all Actions), and 5 engine export presets (`UNITY`, `UNITY_GLTF`, `UNREAL`, `UNREAL_GLTF`, `GODOT`). Approved on [Blender Extensions](https://extensions.blender.org/add-ons/bbone-to-bones/) and published at [GitHub Release v1.0.0](https://github.com/PieroFra/bbone-to-bones/releases/tag/v1.0.0).
+Converts Blender Bendy Bones (`bbone_segments > 1`) into game-ready bone chains (`<name>_seg_00..XX`) with curved joint boundary blending (`< 0.001 m`), a deform-only influence cap, non-destructive `Revert to BBones` (including dead keyframe cleanup across all Actions), and 5 engine export presets (`UNITY`, `UNITY_GLTF`, `UNREAL`, `UNREAL_GLTF`, `GODOT`). Approved on [Blender Extensions](https://extensions.blender.org/add-ons/bbone-to-bones/) and published at [GitHub Release v1.0.1](https://github.com/PieroFra/bbone-to-bones/releases/tag/v1.0.1).
 
-### DEF Controller Auto (`CTRL_DEF` v1.0.0)
+### Auto Rig Layers (`CTRL_DEF` v1.1.1)
 
-Generates tracked, color-coded FK controllers with shared custom shapes from a `DEF_` chain (`DEF -> ORG -> MCH -> CTRL` and variants) with zero dependency cycles, IK/FK snap and multi-chain bake, legacy rig check and one-click migration (`ctrl_def.rig_check`, `ctrl_def.rig_migrate`), and direct binding through A.C.T.D. or native `COPY_TRANSFORMS` constraints. Approved on [Blender Extensions](https://extensions.blender.org/add-ons/ctrl-def/).
+Generates tracked multi-layer FK/IK control rigs (`DEF -> ORG -> MCH -> CTRL` and variants) from `DEF_` chains or any selected bones, with custom Bone Collections, flexible native constraint binding (7 constraint types + optional A.C.T.D. synergy), zero dependency cycles, World `+Y` IK/FK snap and multi-chain bake, `rig_check`/`rig_migrate`/`rig_score`, `naming_doctor`, and cross-rig `remap`. Approved on [Blender Extensions](https://extensions.blender.org/add-ons/ctrl-def/) and published at [GitHub Release v1.1.1](https://github.com/PieroFra/def-controller-auto/releases/tag/v1.1.1).
 
-### Auto Copy Transforms DEF (`A.C.T.D.` v1.6.0)
+### Auto Copy Transforms DEF (`A.C.T.D.` v1.6.1)
 
-Automates Copy Transforms, Rotation, Location, and Scale constraints between a source armature (`MCH_`) and destination armatures (`DEF_`, `ORG_`), with live preview, pattern learning, a reversible JSON registry, and Bake & Export prep verified by real glTF round-trip tests. Approved on [Blender Extensions](https://extensions.blender.org/add-ons/auto-copy-transforms-def/) and indexed on the [XERJ Corpus Hub](https://hub.xerj.org/contributors/PieroFra).
+Automates Copy Transforms, Rotation, Location, and Scale constraints within one armature or across two armatures, with token/LCS/regex mapping, live preview, pattern learning, a reversible JSON registry, faithful backup/restore, and Bake & Export prep verified by real glTF round-trip tests. Approved on [Blender Extensions](https://extensions.blender.org/add-ons/auto-copy-transforms-def/) and indexed on the [XERJ Corpus Hub](https://hub.xerj.org/contributors/PieroFra).
 
-### Intelligent UV Mapping (v1.0.0)
+### Intelligent UV Mapping (v1.1.0)
 
-Automated UV unwrapping driven by curvature (VSA shape clustering), seam pinning, real fill-ratio scaling (`target_coverage`), global texel density normalization, single-material and multi-material UDIM packing, explicit UV layer ownership, linked-mesh batching, a headless `api.run_pipeline` entry point, and an optional RizomUV bridge in the GitHub release edition. Verified across 51 suites (`262` checks) on Blender `4.2.23` and `5.2.3` (Linux and Windows CI) and `5.2.0 LTS` locally, `G3_NATIVE OK` native extension build, UI probe (`91` labels, `flagged=0`), and Blender 5.2 GUI gate (`docs/GATE_G1_CHECKLIST.md`). Approved on [Blender Extensions](https://extensions.blender.org/add-ons/intelligent-uv/) (`v1.0.0` native edition) and published at [GitHub Release v1.0.0](https://github.com/PieroFra/intelligent_uv/releases/tag/v1.0.0) (with optional RizomUV bridge).
+Automated UV unwrapping driven by curvature (VSA shape clustering), seam pinning, real fill-ratio scaling (`target_coverage`), global texel density normalization, single-material and multi-material UDIM packing, explicit UV layer ownership (with 8-UV-layer guards), multi-mesh preview & last-run summary, linked-mesh batching, a headless `api.run_pipeline` entry point, and an optional RizomUV bridge in the GitHub release edition. Verified across 52 suites (`266` checks) on Blender `4.2` and `5.2` (Linux and Windows CI), `G3_NATIVE OK` native extension build, UI probe (`92` labels, `flagged=0`), and Blender 5.2 GUI gate. Approved on [Blender Extensions](https://extensions.blender.org/add-ons/intelligent-uv/) (`v1.1.0` native edition) and published at [GitHub Release v1.1.0](https://github.com/PieroFra/intelligent_uv/releases/tag/v1.1.0).
 
-[Blender Extensions](https://extensions.blender.org/add-ons/intelligent-uv/) | [GitHub Release v1.0.0](https://github.com/PieroFra/intelligent_uv/releases/tag/v1.0.0) | [Direct ZIP Download](https://github.com/PieroFra/intelligent_uv/releases/download/v1.0.0/intelligent_uv-1.0.0.zip) | [Documentation](https://github.com/PieroFra/intelligent_uv#readme)
+[Blender Extensions](https://extensions.blender.org/add-ons/intelligent-uv/) | [GitHub Release v1.1.0](https://github.com/PieroFra/intelligent_uv/releases/tag/v1.1.0) | [Documentation](https://github.com/PieroFra/intelligent_uv#readme)
 
 ### FlexForge (v1.6.2)
 
@@ -106,7 +106,8 @@ All five repositories run recurring regression suites and Blender 4.2/5.2 verifi
 I am open to Python/Blender tool development, technical art pipeline work, and issue reports on any repository tracker.
 
 - **GitHub**: [@PieroFra](https://github.com/PieroFra)
-- **Blender Extensions**: [BBone to Bones](https://extensions.blender.org/add-ons/bbone-to-bones/) | [CTRL_DEF](https://extensions.blender.org/add-ons/ctrl-def/) | [A.C.T.D.](https://extensions.blender.org/add-ons/auto-copy-transforms-def/) | [FlexForge](https://extensions.blender.org/add-ons/flexforge/) | [Author profile](https://extensions.blender.org/author/96040/)
+- **Blender Extensions**: [BBone to Bones](https://extensions.blender.org/add-ons/bbone-to-bones/) | [Auto Rig Layers (`CTRL_DEF`)](https://extensions.blender.org/add-ons/ctrl-def/) | [A.C.T.D.](https://extensions.blender.org/add-ons/auto-copy-transforms-def/) | [Intelligent UV Mapping](https://extensions.blender.org/add-ons/intelligent-uv/) | [FlexForge](https://extensions.blender.org/add-ons/flexforge/) | [Author profile](https://extensions.blender.org/author/96040/)
+- **Feedback & Reviews**: If any of these free add-ons save time in your pipeline, leaving a quick rating or review on [Blender Extensions](https://extensions.blender.org/author/96040/) or opening a GitHub issue helps prioritize upcoming releases.
 - **XERJ Corpus Hub**: [hub.xerj.org/contributors/PieroFra](https://hub.xerj.org/contributors/PieroFra)
 - **Reddit**: [u/Previous-Nebula7736](https://www.reddit.com/user/Previous-Nebula7736/)
 - **ArtStation**: [artstation.com/pierofra](https://www.artstation.com/pierofra/)
