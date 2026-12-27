@@ -9,8 +9,8 @@ Free, GPL-3.0-or-later Blender add-ons for rigging, muscle deformation, weight c
 
 CS & Game Dev student working on Technical Art tools and Blender Python add-ons.
 
-Featured project: [BBone to Bones (`v1.0.1`)](https://github.com/PieroFra/bbone-to-bones/releases/tag/v1.0.1) converts Blender Bendy Bones (`bbone_segments > 1`) into game-ready bone chains (`<name>_seg_00..XX`) with curved joint boundary blending (`< 0.001 m`), a deform-only influence cap, non-destructive `Revert to BBones`, and 5 engine export presets (`UNITY`, `UNITY_GLTF`, `UNREAL`, `UNREAL_GLTF`, `GODOT`).  
-[Vertical 9:16 MP4 (v0.2.1 demo)](https://github.com/PieroFra/bbone-to-bones/releases/download/v0.2.1/bbone_021_9x16.mp4) | [Blender Extensions](https://extensions.blender.org/add-ons/bbone-to-bones/) | [GitHub Release v1.0.1](https://github.com/PieroFra/bbone-to-bones/releases/tag/v1.0.1) | [Documentation](https://github.com/PieroFra/bbone-to-bones#readme)
+Featured project: [BBone to Bones (`v1.1.0`)](https://github.com/PieroFra/bbone-to-bones/releases/tag/v1.1.0) converts Blender Bendy Bones (`bbone_segments > 1`) into game-ready bone chains (`<name>_seg_00..XX`) with curved joint boundary blending (`< 0.001 m`), a deform-only influence cap, non-destructive `Revert to BBones`, and 5 engine export presets (`UNITY`, `UNITY_GLTF`, `UNREAL`, `UNREAL_GLTF`, `GODOT`).  
+[Vertical 9:16 MP4 (v0.2.1 demo)](https://github.com/PieroFra/bbone-to-bones/releases/download/v0.2.1/bbone_021_9x16.mp4) | [Blender Extensions](https://extensions.blender.org/add-ons/bbone-to-bones/) | [GitHub Release v1.1.0](https://github.com/PieroFra/bbone-to-bones/releases/tag/v1.1.0) | [Documentation](https://github.com/PieroFra/bbone-to-bones#readme)
 
 ## Blender Add-on Suite (5 Free GPL-3.0-or-later Add-ons)
 
@@ -20,11 +20,11 @@ https://github.com/user-attachments/assets/fe5c3579-d9e1-4ee6-a5ea-b08252c45f19
 
 The Rigging Suite groups 3 standalone rigging add-ons (zero dependencies between them), alongside FlexForge for pose-driven muscle deformation and Intelligent UV Mapping for UV prep. Pick the tool matching your step:
 
-1. **Exporting Bendy Bones to Unity, Unreal, or Godot:** **[BBone to Bones](https://extensions.blender.org/add-ons/bbone-to-bones/)** (`v1.0.1`)
+1. **Exporting Bendy Bones to Unity, Unreal, or Godot:** **[BBone to Bones](https://extensions.blender.org/add-ons/bbone-to-bones/)** (`v1.1.0`)
 2. **Generating multi-layer FK/IK controllers from any skeleton (`DEF_` or selected bones):** **[Auto Rig Layers (`CTRL_DEF`)](https://extensions.blender.org/add-ons/ctrl-def/)** (`v1.2.0`)
 3. **Wiring `MCH_` / `ORG_` / `DEF_` constraints or ecosystem rigs across one or two armatures:** **[Auto Copy Transforms DEF (`A.C.T.D.`)](https://extensions.blender.org/add-ons/auto-copy-transforms-def/)** (`v1.7.1`)
 4. **Preparing meshes for baking or game engines:** **[Intelligent UV Mapping](https://extensions.blender.org/add-ons/intelligent-uv/)** (`v1.2.2`)
-5. **Adding pose-driven muscles with capped weights to a game rig:** **[FlexForge](https://extensions.blender.org/add-ons/flexforge/)** (`v1.6.2`)
+5. **Adding pose-driven muscles with capped weights to a game rig:** **[FlexForge](https://extensions.blender.org/add-ons/flexforge/)** (`v1.7.0`)
 
 ## By the Numbers
 
@@ -41,15 +41,15 @@ Each repository ships a headless regression suite running inside Blender, releas
 <!-- AUTO-VERSIONS:START -->
 | Add-on | Version | Extensions | Repo | Tracker |
 |---|---|---|---|---|
-| BBone to Bones | v1.0.1 | [Approved (`v1.0.1`)](https://extensions.blender.org/add-ons/bbone-to-bones/) | [PieroFra/bbone-to-bones](https://github.com/PieroFra/bbone-to-bones) | [Issues](https://github.com/PieroFra/bbone-to-bones/issues) |
+| BBone to Bones | v1.1.0 | [Approved (`v1.1.0`)](https://extensions.blender.org/add-ons/bbone-to-bones/) | [PieroFra/bbone-to-bones](https://github.com/PieroFra/bbone-to-bones) | [Issues](https://github.com/PieroFra/bbone-to-bones/issues) |
 | Auto Rig Layers (`CTRL_DEF`) | v1.2.0 | [Approved (`v1.2.0`)](https://extensions.blender.org/add-ons/ctrl-def/) | [PieroFra/def-controller-auto](https://github.com/PieroFra/def-controller-auto) | [Issues](https://github.com/PieroFra/def-controller-auto/issues) |
 | Auto Copy Transforms DEF (`A.C.T.D.`) | v1.7.1 | [Approved (`v1.7.1`)](https://extensions.blender.org/add-ons/auto-copy-transforms-def/) | [PieroFra/auto-copy-transforms-def](https://github.com/PieroFra/auto-copy-transforms-def) | [Issues](https://github.com/PieroFra/auto-copy-transforms-def/issues) |
 | Intelligent UV Mapping | v1.2.2 | [Approved (`v1.2.1`)](https://extensions.blender.org/add-ons/intelligent-uv/) (`v1.2.2` tagged) | [PieroFra/intelligent_uv](https://github.com/PieroFra/intelligent_uv) | [Issues](https://github.com/PieroFra/intelligent_uv/issues) |
-| FlexForge | v1.6.2 | [Approved (`v1.6.2`)](https://extensions.blender.org/add-ons/flexforge/) | [PieroFra/FlexForge](https://github.com/PieroFra/FlexForge) | [Issues](https://github.com/PieroFra/FlexForge/issues) |<!-- AUTO-VERSIONS:END -->
+| FlexForge | v1.7.0 | [Approved (`v1.7.0`)](https://extensions.blender.org/add-ons/flexforge/) | [PieroFra/FlexForge](https://github.com/PieroFra/FlexForge) | [Issues](https://github.com/PieroFra/FlexForge/issues) |<!-- AUTO-VERSIONS:END -->
 
-### BBone to Bones (v1.0.1)
+### BBone to Bones (v1.1.0)
 
-Converts Blender Bendy Bones (`bbone_segments > 1`) into game-ready bone chains (`<name>_seg_00..XX`) with curved joint boundary blending (`< 0.001 m`), a deform-only influence cap, non-destructive `Revert to BBones` (including dead keyframe cleanup across all Actions), and 5 engine export presets (`UNITY`, `UNITY_GLTF`, `UNREAL`, `UNREAL_GLTF`, `GODOT`). Approved on [Blender Extensions](https://extensions.blender.org/add-ons/bbone-to-bones/) and published at [GitHub Release v1.0.1](https://github.com/PieroFra/bbone-to-bones/releases/tag/v1.0.1).
+Converts Blender Bendy Bones (`bbone_segments > 1`) into game-ready bone chains (`<name>_seg_00..XX`) with curved joint boundary blending (`< 0.001 m`), a deform-only influence cap, non-destructive `Revert to BBones` (including dead keyframe cleanup across all Actions), and 5 engine export presets (`UNITY`, `UNITY_GLTF`, `UNREAL`, `UNREAL_GLTF`, `GODOT`). Approved on [Blender Extensions](https://extensions.blender.org/add-ons/bbone-to-bones/) and published at [GitHub Release v1.1.0](https://github.com/PieroFra/bbone-to-bones/releases/tag/v1.1.0).
 
 ### Auto Rig Layers (`CTRL_DEF` v1.2.0)
 
@@ -65,7 +65,7 @@ Automated UV unwrapping driven by curvature (VSA shape clustering), torus topolo
 
 [Blender Extensions](https://extensions.blender.org/add-ons/intelligent-uv/) | [GitHub Release v1.2.2](https://github.com/PieroFra/intelligent_uv/releases/tag/v1.2.2) | [Documentation](https://github.com/PieroFra/intelligent_uv#readme)
 
-### FlexForge (v1.6.2)
+### FlexForge (v1.7.0)
 
 Pose-driven muscle deformation for game-ready rigs: helper chains with anatomical taper and directional drivers, capsule skinning with torso half-space planes, weight transfer and L/R mirror, a 4-weight influence cap, shape key and timeline bounce baking, LOD-aware engine budget checks, and glTF (`.glb`) export checked against Godot and Unity. Approved on [Blender Extensions](https://extensions.blender.org/add-ons/flexforge/).
 
